@@ -3,13 +3,21 @@
 > 오프라인 퍼스트 멀티 기기 동기화와 AI 코치를 갖춘 개인 습관 트래커.
 > Next.js 16 · Supabase · IndexedDB · Gemini
 
-- 🔗 **라이브 데모** — <https://habit-tracker-ashy-seven.vercel.app/>
-- 🎭 **데모 진입** — 로그인 페이지의 _"데모 계정으로 둘러보기"_ 버튼 한 번 → 14일치 샘플 데이터가 채워진 화면으로 바로 이동합니다.
-- 📓 **개발 일지** — [동기화 안정화 사이클 (1주 도그푸딩)](notes/sync-stabilization-log.md)
+| 구분 | 링크 | 비고 |
+| :--- | :--- | :--- |
+| **Live Service** | [서비스 바로가기](https://habit-tracker-ashy-seven.vercel.app/) | 오프라인 퍼스트 멀티 디바이스 동기화·AI 코치 웹 앱 (PWA) |
+| **Troubleshooting** | [트러블슈팅 기록 보기](https://github.com/mulddang2/habit-tracker#-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%8D%BC%EC%8A%A4%ED%8A%B8-%EB%8F%99%EA%B8%B0%ED%99%94-%EC%95%88%EC%A0%95%ED%99%94-adr-001--adr-002) | 멀티 기기 동기화 충돌·캐시 무효화 설계 기록 |
+
+
+<!-- - 📓 **개발 일지** — [동기화 안정화 사이클 (1주 도그푸딩)](notes/sync-stabilization-log.md) -->
 
 ![습관 트래커 — 로그인 · 습관 · 달력 · 통계 한눈에 보기](public/screenshots/screens-overview.png)
 
 ![습관 체크 → 통계 반영 흐름](public/screenshots/flow-check-to-stats.gif)
+
+
+
+---
 
 ## 📌 프로젝트 소개
 
